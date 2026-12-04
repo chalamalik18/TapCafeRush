@@ -12,7 +12,7 @@ require(launcherIdentityMode in setOf("language", "region")) {
     "launcherIdentityMode must be language or region"
 }
 
-val localeConfigFile = layout.projectDirectory.file("app/main/res/xml/locales_config.xml")
+val localeConfigFile = layout.projectDirectory.file("main/res/xml/locales_config.xml")
 val supportedLocales = DocumentBuilderFactory.newInstance().newDocumentBuilder()
     .parse(localeConfigFile.asFile).getElementsByTagName("locale").let { nodes ->
         (0 until nodes.length).map {
