@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Tap Cafe Rush</string>
+    <color name="ic_launcher_background">#000a3c</color>
+    <item type="mipmap" name="launcher_foreground">@mipmap/ic_launcher_foreground</item>
+</resources>
