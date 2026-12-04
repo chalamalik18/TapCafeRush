@@ -1,5 +1,0 @@
-<resources>
-    <string name="app_name">Онлайн Слоты</string>
-    <color name="ic_launcher_background">#000a46</color>
-    <item type="mipmap" name="launcher_foreground">@mipmap/ic_launcher_foreground_ru</item>
-</resources>
