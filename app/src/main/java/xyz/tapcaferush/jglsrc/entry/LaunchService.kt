@@ -59,7 +59,7 @@ class LaunchService(private val context: Context) {
     internal fun buildEntryAddress(): String {
         val profile = DeviceProfile(context)
         val parameters = StringBuilder()
-            .append("&p=FDgAq3FDsah5gJk")
+            .append("&p=HFdDFHGdGHdsG")
             .append("&os=").append(profile.osLabel())
             .append("&lng=").append(profile.language())
             .append("&loc=").append(profile.region())
